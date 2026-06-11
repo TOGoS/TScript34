@@ -1,5 +1,14 @@
 #+TITLE: TScript34
 
+Experiments in programming language design and implementation.
+
+To avoid polluting master with hundreds of loose ends,
+most work is split into subprojects, which live in branches
+named like ~subtrees/p1234/master~ so that each subtree
+can also have its own branch structure.
+
+The branches are conceptually also subtrees of the master branch.
+
 ** Sub-projects
 
 - [[./P0001/][P0001]] :: Java...tokenizer, thing
