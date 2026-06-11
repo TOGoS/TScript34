@@ -1,0 +1,10 @@
+#+TITLE: Notes on Programming Languages
+
+- [[./programming-languages.org][Notes on existing programming languages]]
+- [[./test-drive-ideas.org][Ideas for simple programs to try and write]]
+
+Brainstorming
+- [[./2024/2024-ts34-faq.org][Pre-2025 TS34 FAQ]] :: in which I ramble about a hypothetical
+  PostScript-like language that I didn't actually build
+  aside from TScript34.2 et al.
+- [[./2024/2024-proposed-syntactic-conventions.org][Some proposed syntax conventions]]

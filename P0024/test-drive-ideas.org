@@ -1,0 +1,57 @@
+** Ideas for programs
+
+For me to try to write as a pedagogical excercise to learn any of those interesting languages/tools.
+
+*** Scripting language
+
+**** TScript34 interpreter
+
+And/or something like Factor, which seems good.
+
+**** Scheme interpreter
+**** Lox interpreter
+**** OpenSCAD script breaker-upper
+
+i.e. 'Parse' .scad source (enough to identify ~use~, ~include~, and maybe ~import~ s),
+rewrite dependency paths.
+
+*** Shape generation
+
+**** Polhedron generator
+
+Generate STL or SCAD or CSG files.
+
+*** Batch processes
+
+Generate smaller versions of all our photos.
+
+Prereq: photo smallification database standard (see M4909T-321).
+
+*** Content-management utilities
+
+**** Digest functions
+
+SHA-1 and Tiger[Tree] are kind of foundational for a lot of other stuff I do.
+So make sure you can do those!
+
+A very basic digest function can just sum all the byte values into a
+64-bit int or something.
+
+**** PicCouch
+
+**** A blog engine
+
+So friends can easily write about their projects.
+
+**** To-do list
+
+Every language has a tutorial for this.
+
+Mine could load my TEF files.
+
+**** Photo archive management
+
+Dump all the raw photos on there
+and give Sara (and myself) an easy UI for
+- finding photos that haven't been decided about
+- picking a proper compression level for each

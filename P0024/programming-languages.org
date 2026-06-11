@@ -1,0 +1,324 @@
+#+TITLE: TOGoS's Programming Language Notes
+
+** Interesting Languages, VMs, and other programming tools
+
+*** [[https://github.com/cadquery/cadquery][CadQuery]] :cad:opencascade:python:
+
+#+begin_quote
+CadQuery is an intuitive, easy-to-use Python module for building parametric 3D CAD models
+#+end_quote
+
+Similar to OpenSCAD, but Python and uses Open CASCADE instead of CGAL or whatever.
+Supports STEP import, which is maybe good?
+
+*** Clojure
+
+The more I read about it the more I think it'd be right up my alley.
+
+#+begin_quote
+The first thing I look for when checking out a new programming
+language is immutable persistent data structures. This is an injury
+I've gotten from Clojure, which has them out of the box. I tend to
+structure my whole app around these kinds of data structures. They are
+smart, fast, efficient, immutable and amazing.
+#+end_quote
+(https://www.augustl.com/blog/2019/you_have_to_know_about_persistent_data_structures)
+
+*** [[http://collapseos.org/][CollapseOS]]
+
+There is [[https://github.com/schierlm/collapseos-uxn][a UXN port]].
+
+*** Common Lisp
+
+People on HN rave about it.
+
+Here's [[https://turtleware.eu/static/paste/wecl-test-gl/main.html][some web-embeddable Common Lisp]].
+
+*** D
+
+Has some [[https://bradley.chatha.dev/blog/dlang-propaganda/features-of-d-that-i-love/][neat features]] that I didn't know about
+when I was using it back in 2009 or whenever.
+
+*** [[https://adam-mcdaniel.github.io/dune-website/posts/showcase/][Dune shell]]
+
+*** [[https://re.factorcode.org/2024/09/factor-0-100-now-available.html][Factor]]
+
+It's like Forth.  Or Joy.
+
+Factor uses square brackets to quote programs, similar to Joy.
+
+*** [[https://htmx.org/][HTMX]]
+
+Allows you to do more 'dynamic stuff' using extended HTML tags and attributes.
+Use it by including:
+
+#+begin_src html
+<script
+	src="https://unpkg.com/htmx.org@2.0.3/dist/htmx.js"
+	integrity="sha384-BBDmZzVt6vjz5YbQqZPtFZW82o8QotoM7RUp5xOxV3nSJ8u2pSdtzFAbGKzTlKtg"
+	crossorigin="anonymous"
+></script>
+#+end_src
+
+(You may of course want to mirror it instead of using that CDN.)
+
+Several Unison folks like to use it to avoid writing JavaScript.
+
+*** [[https://www.idris-lang.org/][Idris]]
+
+Dependent types.
+
+- [[https://idris2.readthedocs.io/en/latest/tutorial/index.html][Tutorial]]
+- [[https://github.com/idris-lang/Idris-dev/wiki/Windows-Binaries][Windows binaries]]
+
+*** Joy
+
+Notably, to me, Joy can use ~[...]~ for both list literals and programs
+because literal values are also operations that push themselves to the stack.
+So ~[2]~ is simultaneously a list of the number 2 and a program that
+pushes 2 to the stack.
+
+#+begin_quote
+Joy has a useful device, the linrec combinator, which allows computation of anonymous
+functions that might have been defined recursively using a linear recursive pattern.
+#+end_quote
+
+Hmm, very Typeresqe.
+
+Like Forth, Joy uses parentheses for comments.
+
+*** [[https://web.cs.wpi.edu/~jshutt/kernel.html][Kernel]] (a Lisp)
+
+Linked-to by [[https://news.ycombinator.com/item?id=44312760][a response]] to my HN comment complaining about lack of support for arbitrary objects in S-expressions.
+
+I'm not sure if it actually solves the problem I have in mind, but it sounds interesting.
+
+[[https://github.com/dbohdan/klisp][klisp]] is an implementation of it.
+
+*** [[https://github.com/ninja-build/ninja][Ninja]]
+
+A Make-like build tool.
+
+In this list because [[https://neugierig.org/software/blog/2020/05/ninja.html][this article]] by the author that was [[https://news.ycombinator.com/item?id=42268310][posted on
+Hacker News]] peeked (sic) my interest.  [[https://news.ycombinator.com/item?id=42269209][Tangential comment where I mention TDAR]].
+
+*** [[https://www.nushell.sh/][NuShell]]
+
+Tries to solve some of the same problems I always try to solve with my
+command languages.
+
+*** Prolog
+
+[[https://thingspool.net/morsels/page-10.html][Seems reasonable enough]].
+
+*** Racket
+
+And [[https://github.com/racket/zuo][Zuo]], which is like a tiny subset of Racket.
+
+*** [[https://raku.org/][Raku]] (Perl 6)
+
+It is probably what I should have been diving into all this time.
+
+Has that rule system for making parsers.
+
+This probably makes Raku an especially good choice for anything
+that requires parsing, which is a lot of what I do.
+
+Also I think it gives acess to the AST, so you could write
+a program that compiles itself to something else.
+
+Messing around in Scratch38-S0012.
+
+*** [[https://www.red-lang.org/][Red]]
+
+It's like Rebol.
+
+*** [[https://www.roc-lang.org/][Roc]]
+
+#+begin_quote
+Roc is an Elm-inspired language, and one of the differences is this
+"[[https://www.roc-lang.org/platforms][platforms]]" concept - sounds like something you'll enjoy reading.
+#+end_quote
+(bbkane_ [[https://www.reddit.com/r/programming/comments/1u04bdc/comment/oql24h4/][on Reddit]])
+
+There's also [[https://www.youtube.com/@SoftwareUnscripted?app=desktop][a podcast]] by the Roc guy that is supposedly not limited to Roc stuff.
+
+*** [[https://scrapscript.org/][Scrapscript]]
+
+#+begin_quote
+- all expressions are content-addressible "scraps"
+- all programs are data
+- all programs are "platformed"
+#+end_quote
+
+- 'Uses managed effects (like Elm and Roc) to maintain a small yet extensible surface area.'
+  - (https://scrapscript.org/guide)
+
+Author: [[https://news.ycombinator.com/user?id=surprisetalk][suprisetalk]]
+
+*** [[https://justine.lol/lambda/][SectorLambda]]
+
+#+begin_quote
+Unlike LISP, lambda calculus does head reduction, so the
+evaluator could be thought of as lazily consuming a stream
+of continuations
+#+end_quote
+
+This sounds interesting and maybe something I would appreciate if I understood what it meant.
+
+*** [[https://www.tcl-lang.org/software/tcltk/9.0.html?post=new][Tcl 9]]
+
+BoingBoomTschak posted [[https://news.ycombinator.com/item?id=41664069][their hype checklist]] on HN.
+
+Tcl has [[https://justine.lol/lex/][some weird stuff]].  Don't use its syntax as something to commpatible with.
+
+*** [[https://docs.racket-lang.org/ts-guide/quick.html#%28part._.Using_.Typed_.Racket_from_the_.Racket_.R.E.P.L%29][Typed Racket]]
+
+*** [[https://www.unison-lang.org/][Unison]]
+
+Have horsed around with it a bit already.
+Notes and programs in Scratch38-S0010.
+
+Have yet to build anything serious with it.
+
+- [X] Cloud HTTP 'time service' tutorial
+- [X] Push something to Share
+  - https://share.unison-lang.org/@togos/time-service
+
+Ongoing 'learn unison' project: [[https://share.unison-lang.org/@togos/cubegen][cubegen]].  Notes and scratch file in Scratch38-S0010.
+
+**** Talks
+
+Thread: https://discord.com/channels/862108724948500490/1287131456971215022
+
+From Unison for All 2024 ([[https://www.youtube.com/playlist?list=PLQ0IlHfOk1GjQah6kjsknDpOQZDpf5iYP][YouTube playlist]])
+
+TODO: Download and put on phone
+- [X] Distributed Streaming :: https://www.youtube.com/watch?v=cdn5CQQXfJc
+- [X] Backpropagation :: https://www.youtube.com/watch?v=1N5sF0FTlU0
+- [X] How to Learn a Language :: https://www.youtube.com/watch?v=hFD5UoMbVIU
+- [X] UIs in Unison :: https://www.youtube.com/watch?v=GftCIp0amjA
+- [X] Fun with Actors :: https://www.youtube.com/watch?v=u5nWbXyrC8Y
+- [X] The WUH stack :: https://youtu.be/5l5MJIZLQ2M?list=PLQ0IlHfOk1GjQah6kjsknDpOQZDpf5iYP
+- [X] Potions command-line option parser :: https://www.youtube.com/watch?v=YipyB1Md7Po
+- [X] Toward a rich and graphical UCM :: https://www.youtube.com/watch?v=De467VOA2-I
+- [X] The Busy Beaver Problem
+- [X] Closing remarks
+
+I put these on my phone and also on TOGThoms1's D drive (WSITEM-3302.1) at "D:/share/2019/podcasts/programming/Unison_For_All_2024".
+
+Others not from the conference (see [[https://www.youtube.com/channel/UCwNb-TXaavfoTgDu8UglXyw][Unison's YouTube channel]])
+- [X] [[https://www.youtube.com/watch?v=BDe28veTf1U][Stream Transformers with Paul and Runar]] - Also on D drive and phone SD card.
+
+*** [[https://100r.co/site/uxn.html][Uxn]] / [[https://wiki.xxiivv.com/site/uxntal.html][Tal]]
+
+#+BEGIN_QUOTE
+The Uxn/Varvara ecosystem is a personal computing stack
+based on a small virtual machine that lies at the heart of our software,
+and that allows us to run the same application on a variety of systems.
+#+END_QUOTE
+
+Sounds very similar to what I'm going for,
+so why not!
+
+**** WebAssembly
+
+Might be slightly less 'minimal' than what I'm going for, here,
+though admittedly I haven't tried it.
+
+TODO: Read https://www.javaadvent.com/2022/12/webassembly-for-the-java-geek.html
+
+It is compelling as a compilation target.
+
+** Misc Notes
+*** [[https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/coroutines-philosophy/][Clark Greenend on coroutines]]
+
+He's the author of PuTTY.
+He talks about what I call 'the reader-writer problem' and
+how coroutines solve it in '[[https://www.chiark.greenend.org.uk/~sgtatham/quasiblog/coroutines-philosophy/#use-cases][use cases]]'
+
+*** [[https://news.ycombinator.com/user?id=dkjaudyeqooe][Some guy on HN]] seems to be after something similar
+
+#+begin_quote
+I've been working on something centered around extensibility, or
+metaprogramming, coming from a strictly imperative angle, with the
+belief that anything else (functional, relational/logic based,
+whatever) can be built on top of that.
+
+A few guiding principles are:
+
+- simplicity above all, with as few fundamental elements as possible
+
+- the parser is a separate issue, just write your own syntax to avoid
+  the most divisive bikeshed element of PL design, or pick the C like
+  or ALGOL like one out of the box. You very likely want your own
+  syntax anyway as you write extensions.
+
+- every language element, from modules down to function calls, are
+  first class, ie have an (implementing) type, can be stored in
+  variables and used in expressions, be introspected and
+  evaluated/deployed.
+
+- runs at compile time, compiles at run time (code generation/partial
+  evaluation/dynamic code)
+
+- generates C, Java, Python and various bytecodes to maximise
+  interoperability, code availability and deployability
+
+- has no standard runtime or standard library of its own, is entirely
+  parasitic on other environments
+
+Even if it ends up being completely useless, it's a really interesting
+exercise in design.
+#+end_quote
+
+([[https://news.ycombinator.com/item?id=39455060][HN comment]])
+
+*** [[https://github.com/candy-lang/candy][Candy]] - a functional language with assertions in place of types
+
+Seems similar to what I was thinking w.r.t. a scheme-like where
+you could define constraints like so:
+
+#+begin_src scheme
+  (define (divide a b)
+    (assert (is-number a))
+    (assert (is-number b))
+    (assert (is-nonzero b))
+    (...logic to do the division here))
+#+end_src
+
+That said, not sure if it follow the *other* principles I have in
+mind about there being no types distinct from behavior.
+The README indicates there are some 'predefined types',
+such as int, text, list, struct.
+Can I define my own thing that 'looks like' a list?
+
+(My current thinking is that lists should just be values
+that can be ~car~red and ~cdr~ed and ~cons~ed.)
+
+*** [[https://github.com/refaktor/rye][Rye]] - A mostly-pure, low-syntax homoiconic scriping langyuage
+
+*** [[https://without.boats/blog/coroutines-and-effects/][Coroutines and Effects]]
+
+Relevant to my thought that we can "just use monads" for I/O:
+
+#+begin_quote
+These are not the only language features that can be used to model
+effects, and other features also fall into one of these buckets. For
+example, monads are also statically typed and lexically
+scoped. However, a major objection to monads is that they model
+effects in a specifically layered way, so that for example there is a
+distinction between an IO<Result<T, E>> and a Result<IO<T>,
+E>. Coroutines on the other hand are order-independent: all coroutine
+that yield Pending and Exception have the same type, there is no
+distinction of order. The same is true of effect handlers.
+#+end_quote
+
+*** [[https://xorvoid.com/forsp.html][Forsp]]
+
+A Forthlike language with some interesting ideas.
+~$foo~ defines (in a lexical scope delimited by..parens, I think)
+the name ~foo~ to mean the thing on top of the stack.
+~'foo~ quotes the symbol, and
+~^foo~ puts the thing identified by ~foo~ onto the stack instead of executing it.
+~'foo pop~ and ~'foo push~ store and load the value defined by ~foo~, respectively.
