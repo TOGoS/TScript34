@@ -11,6 +11,38 @@ CadQuery is an intuitive, easy-to-use Python module for building parametric 3D C
 Similar to OpenSCAD, but Python and uses Open CASCADE instead of CGAL or whatever.
 Supports STEP import, which is maybe good?
 
+*** [[https://cinch.systems/][Cinch]]
+:PROPERTIES:
+:CUSTOM_ID: 20261219-cinch-lang
+:REFERENCED_FROM: https://news.ycombinator.com/item?id=50953941
+:END:
+
+[[[https://www.iankduncan.com/engineering/2026-11-24-introducing-cinch][Introduction]]]
+
+Lots of things I like:
+- Linear types, like in Indris
+- Dependent types, e.g. ~vhead: Vec (n + 1) a -> a~, like in Idris
+- Refinement types, e.g. ~type Positive = { n: Nat | 0 < n }~, like in Raku
+- ~!~ and ~?~ allowed in function names, like in Ruby
+- Declared effects, like in Unison
+- Self-hosted
+- Kebab-case names
+
+Supposedly similar to [[#20261219-rattle-lang][Rattle]],
+hence finding it on [[https://news.ycombinator.com/item?id=50953345][the HN thread about Rattle]].
+
+[[https://news.ycombinator.com/item?id=50954681][Another comment]] on the HN thread:
+
+#+begin_quote
+Still reading through it but it looks brilliant! Exactly the sort of language I’ve always dreamt about. Have you considered trying content addressing for code like Unison does?
+#+end_quote
+
+[[https://news.ycombinator.com/item?id=50955253][iand675's reply]]:
+
+#+begin_quote
+I have considered it, and think there's a pretty clear evolutionary path towards that, but it's not my top priority quite yet.
+#+end_quote
+
 *** Clojure
 
 The more I read about it the more I think it'd be right up my alley.
@@ -95,6 +127,14 @@ I'm not sure if it actually solves the problem I have in mind, but it sounds int
 
 [[https://github.com/dbohdan/klisp][klisp]] is an implementation of it.
 
+*** [[https://docs.mech-lang.org/guides/mech-in-fifteen-minutes.html#26222977729876424][Mech]]
+:PROPERTIES:
+:CUSTOM_ID: 20261219-mech-lang
+:REFERENCED_FROM: https://news.ycombinator.com/item?id=50955909
+:END:
+
+Kebab-case, a la [[#20261219-cinch-lang][Cinch]].
+
 *** [[https://github.com/ninja-build/ninja][Ninja]]
 
 A Make-like build tool.
@@ -128,6 +168,12 @@ Also I think it gives acess to the AST, so you could write
 a program that compiles itself to something else.
 
 Messing around in Scratch38-S0012.
+
+*** [[https://github.com/anthropics/rattle][Rattle]]
+:PROPERTIES:
+:CUSTOM_ID: 20261219-rattle-lang
+:REFERENCED_FROM: https://news.ycombinator.com/item?id=50953345
+:END:
 
 *** [[https://www.red-lang.org/][Red]]
 
